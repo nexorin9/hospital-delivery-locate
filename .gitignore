@@ -1,0 +1,38 @@
+# 运行时与本地环境
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+*.egg-info/
+build/
+dist/
+target/
+coverage/
+.next/
+data/
+logs/
+out/
+.state/
+cache/
+
+# Python 缓存与工具缓存
+__pycache__/
+*.py[cod]
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 运行时产物
+*.log
+*.tmp
+*.temp
+*.sqlite
+*.sqlite3
+
+# round 元数据（不属于本项目产物）
+score.json

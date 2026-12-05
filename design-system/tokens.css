@@ -1,0 +1,177 @@
+/* 院内配送地点指派系统 · 设计令牌（CSS 自定义属性导出）
+ *
+ * 真源：design-system/tokens.json —— 本文件由真源导出后按 uis/UI_BASELINE.md 补齐
+ * focus / reduced-motion / tabular-nums 三组基线要求，请勿单独改这里的值。
+ *
+ * 用法：本产品不建 Web 面板，本文件服务于两处：
+ *   1) 终端 ANSI 映射表的样式名对照（见 docs/DESIGN.md「令牌 → 终端 ANSI」）；
+ *   2) 导出 xlsx 的样式参数对照（见 docs/DESIGN.md「令牌 → 导出 xlsx 样式」）；
+ *   3) 若日后补一个 HTML 预览页，本文件可直接 :root 引入作为唯一样式来源。
+ *
+ * 硬约束：除 0 / 1px / 100% 外不出现裸值；禁止 emoji 当图标；字号一律 rem。
+ */
+
+:root {
+  /* === 表面 === */
+  --color-surface-base: #FFFFFF;
+  --color-surface-subtle: #F7F8FA;
+  --color-surface-sunken: #F2F3F5;
+  --color-surface-inverse: #1F2328;
+
+  /* === 描边 === */
+  --color-border-hairline: #E5E6EB;
+  --color-border-strong: #D0D3D9;
+  --color-border-focus: #1A6FD4;
+
+  /* === 文字 === */
+  --color-text-primary: #1F2328;
+  --color-text-secondary: #646A73;
+  --color-text-placeholder: #98A2AC;
+  --color-text-inverse: #FFFFFF;
+  --color-text-disabled: #98A2AC;
+
+  /* === 主色（只用于位置码 / 进度 / 链接，不铺大面积背景） === */
+  --color-primary-base: #1A6FD4;
+  --color-primary-strong: #12539E;
+  --color-primary-ink: #12539E;
+  --color-primary-surface: #E8F0FC;
+  --color-primary-on: #FFFFFF;
+
+  /* === 语义四色（状态专用，不得挪用为装饰） === */
+  --color-success-base: #17864B;
+  --color-success-ink: #0F6B3A;
+  --color-success-surface: #E6F4EC;
+  --color-success-on: #FFFFFF;
+
+  --color-warning-base: #B7791F;
+  --color-warning-ink: #8A5A10;
+  --color-warning-surface: #FBF1DF;
+  --color-warning-on: #FFFFFF;
+
+  --color-danger-base: #C23B33;
+  --color-danger-ink: #A82B24;
+  --color-danger-surface: #FBE9E7;
+  --color-danger-on: #FFFFFF;
+
+  --color-info-base: #175CD3;
+  --color-info-ink: #12459E;
+  --color-info-surface: #E8F0FC;
+  --color-info-on: #FFFFFF;
+
+  /* === 模型调用标记 === */
+  --color-model-base: #7A5AF8;
+  --color-model-ink: #5B3FD6;
+  --color-model-surface: #EFEBFD;
+
+  /* === 降级态横幅 === */
+  --color-banner-degraded-bg: #B54708;
+  --color-banner-degraded-fg: #FFFFFF;
+
+  /* === 字体 === */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* === 字号阶梯（基数 14，rem 表达） === */
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2rem;
+
+  --text-line-height-heading: 1.25;
+  --text-line-height-body: 1.5;
+  --text-line-height-table: 1.35;
+  --text-line-height-number: 1.1;
+
+  --text-weight-regular: 400;
+  --text-weight-medium: 500;
+  --text-weight-semibold: 600;
+
+  /* 位置码 / 订单号 / 幂等键 / 置信度 / 摘要：等宽 + 等宽数字 */
+  --text-numeric: tabular-nums;
+
+  /* === 间距（4 基数，8 主格） === */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* === 圆角（卡片 / 浮层 / 模态三级） === */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 999px;
+
+  /* === 阴影 === */
+  --shadow-card: 0 1px 2px rgba(31, 35, 40, 0.06);
+  --shadow-overlay: 0 4px 12px rgba(31, 35, 40, 0.12);
+  --shadow-modal: 0 12px 32px rgba(31, 35, 40, 0.16);
+  --shadow-focus: 0 0 0 2px #FFFFFF;
+
+  /* === 动效四档（本产品无界面动效，留给日后 HTML 预览） === */
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 240ms;
+  --dur-4: 320ms;
+
+  --ease-enter: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-move: ease-in-out;
+
+  /* === 尺寸 === */
+  --size-border-hairline: 1px;
+  --size-focus-ring-width: 2px;
+  --size-focus-ring-offset: 2px;
+  --size-table-row-height: 32px;
+  --size-table-row-height-standard: 36px;
+  --size-table-row-height-clickable: 44px;
+  --size-table-header-height: 36px;
+  --size-table-page-size: 200;
+  --size-terminal-width-compact: 120;
+  --size-terminal-width-wide: 160;
+  --size-press-shift: 1px;
+}
+
+/* === 基线必备：焦点可见（七态之「焦点可见」） ===
+ * 任何可交互元素都必须保留这一圈；禁止清空 outline 属性来顶掉。 */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: var(--size-focus-ring-width) solid var(--color-border-focus);
+  outline-offset: var(--size-focus-ring-offset);
+  border-radius: var(--radius-md);
+}
+
+/* === 基线必备：表格数值列等宽数字 === */
+.numeric-cell,
+td.numeric,
+th.numeric {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* === 基线必备：动效降级（本产品当前无界面动效，规则先立好） === */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}

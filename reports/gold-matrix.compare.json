@@ -1,0 +1,234 @@
+{
+  "columns": {
+    "human_baseline": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "ambiguity_reject_rate": 1.0,
+      "unprocessed_rate": 0.0,
+      "counts": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 0,
+        "tn": 34
+      }
+    },
+    "rule_baseline": {
+      "precision": 0.7429,
+      "recall": 1.0,
+      "ambiguity_reject_rate": 0.7353,
+      "unprocessed_rate": 0.0,
+      "counts": {
+        "tp": 26,
+        "fp": 9,
+        "fn": 0,
+        "tn": 25
+      }
+    },
+    "fusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "ambiguity_reject_rate": 1.0,
+      "unprocessed_rate": 0.0,
+      "counts": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 0,
+        "tn": 34
+      }
+    }
+  },
+  "per_case": [
+    {
+      "case_id": "G051",
+      "text": "内科楼3层普外二病区",
+      "rule": {
+        "verdict": "assigned",
+        "code": "DEPT-SURG-2",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：building 级不一致：原话写「内科楼」，候选 DEPT-SURG-2 的该级为「外科楼」；floor 级不一致：原话写「内科楼3层」，候选 DEPT-SURG-2 的该级为「外科楼3层」",
+        "suspect": true,
+        "inconsistencies": [
+          "building 级不一致：原话写「内科楼」，候选 DEPT-SURG-2 的该级为「外科楼」",
+          "floor 级不一致：原话写「内科楼3层」，候选 DEPT-SURG-2 的该级为「外科楼3层」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G052",
+      "text": "外科楼3层康复医学科",
+      "rule": {
+        "verdict": "assigned",
+        "code": "DEPT-REHAB",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：building 级不一致：原话写「外科楼」，候选 DEPT-REHAB 的该级为「内科楼」；floor 级不一致：原话写「外科楼3层」，候选 DEPT-REHAB 的该级为「内科楼3层」",
+        "suspect": true,
+        "inconsistencies": [
+          "building 级不一致：原话写「外科楼」，候选 DEPT-REHAB 的该级为「内科楼」",
+          "floor 级不一致：原话写「外科楼3层」，候选 DEPT-REHAB 的该级为「内科楼3层」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G053",
+      "text": "住院部2层普外二病区312房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-2-312",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：building 级不一致：原话写「住院部」，候选 ROOM-SURG-2-312 的该级为「外科楼」；floor 级不一致：原话写「住院部2层」，候选 ROOM-SURG-2-312 的该级为「外科楼3层」",
+        "suspect": true,
+        "inconsistencies": [
+          "building 级不一致：原话写「住院部」，候选 ROOM-SURG-2-312 的该级为「外科楼」",
+          "floor 级不一致：原话写「住院部2层」，候选 ROOM-SURG-2-312 的该级为「外科楼3层」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G055",
+      "text": "东院区普外二病区",
+      "rule": {
+        "verdict": "assigned",
+        "code": "DEPT-SURG-2",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：campus 级不一致：原话写「东院区」，候选 DEPT-SURG-2 的该级为「主院区」",
+        "suspect": true,
+        "inconsistencies": [
+          "campus 级不一致：原话写「东院区」，候选 DEPT-SURG-2 的该级为「主院区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G056",
+      "text": "普外二病区201房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-3-201",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：department 级不一致：原话写「普外二病区」，候选 ROOM-SURG-3-201 的该级为「普外三病区」",
+        "suspect": true,
+        "inconsistencies": [
+          "department 级不一致：原话写「普外二病区」，候选 ROOM-SURG-3-201 的该级为「普外三病区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G057",
+      "text": "营养科312房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-2-312",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：department 级不一致：原话写「营养科」，候选 ROOM-SURG-2-312 的该级为「普外二病区」",
+        "suspect": true,
+        "inconsistencies": [
+          "department 级不一致：原话写「营养科」，候选 ROOM-SURG-2-312 的该级为「普外二病区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G058",
+      "text": "骨科病区315房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-2-315",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：department 级不一致：原话写「骨科病区」，候选 ROOM-SURG-2-315 的该级为「普外二病区」",
+        "suspect": true,
+        "inconsistencies": [
+          "department 级不一致：原话写「骨科病区」，候选 ROOM-SURG-2-315 的该级为「普外二病区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G059",
+      "text": "康复医学科201房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-3-201",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：department 级不一致：原话写「康复医学科」，候选 ROOM-SURG-3-201 的该级为「普外三病区」",
+        "suspect": true,
+        "inconsistencies": [
+          "department 级不一致：原话写「康复医学科」，候选 ROOM-SURG-3-201 的该级为「普外三病区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    },
+    {
+      "case_id": "G060",
+      "text": "儿科门诊312房",
+      "rule": {
+        "verdict": "assigned",
+        "code": "ROOM-SURG-2-312",
+        "reason": "唯一命中"
+      },
+      "fusion": {
+        "verdict": "ambiguous",
+        "code": "",
+        "reason": "路径不一致存疑交人工：department 级不一致：原话写「儿科门诊」，候选 ROOM-SURG-2-312 的该级为「普外二病区」",
+        "suspect": true,
+        "inconsistencies": [
+          "department 级不一致：原话写「儿科门诊」，候选 ROOM-SURG-2-312 的该级为「普外二病区」"
+        ]
+      },
+      "attribution": "R1 路径一致性：规则基线未校验楼栋/科室全链，融合指派检出矛盾并拒答（T22）"
+    }
+  ],
+  "concept_probe": {
+    "not_a_product_metric": true,
+    "note": "中文概念归一化对照集只作机制泛化参照，不参与通过判定与 README 准确率表述",
+    "samples": [
+      {
+        "text": "普外二区",
+        "standard": "普外二病区"
+      },
+      {
+        "text": "营养食堂",
+        "standard": "营养科"
+      },
+      {
+        "text": "老住院部",
+        "standard": "住院部"
+      }
+    ]
+  }
+}
